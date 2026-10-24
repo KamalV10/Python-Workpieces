@@ -1,7 +1,5 @@
 # SETUP.en.md
 
-Перевод сделан машинно. Возможны ошибки которые будут исправлены вручную позже
-
 ## Requirements
 
 ### [k_board.py](https://github.com/KamalV10/Python-Workpieces/blob/main/k_board.py)
@@ -20,14 +18,21 @@
 
 ### [game.py](https://github.com/KamalV10/Python-Workpieces/blob/main/game.py)
 
-1. *Required libraries: [pygame](https://pypi.org/project/pygame/)*
-2. *Python version: 3.0 to 3.12*
-3. *pip version: 2.6.1*
+1. *Python version: 3.0 to 3.12*
+2. *pip version: 2.6.1 and above*
+3. *Required libraries: [pygame](https://pypi.org/project/pygame/)*
 ```pip install pygame```
 
-[turtle_paint.py](https://github.com/KamalV10/Python-Workpieces/blob/main/turtle_paint.py)
+### [turtle_paint.py](https://github.com/KamalV10/Python-Workpieces/blob/main/turtle_paint.py)
 
 1. *Linux-specific: Ensure the [tkinter](https://docs.python.org/3/library/tkinter.html) module is installed.*
+
+### [cli_rich.py](https://pypi.org/project/rich/)
+
+1. *Python version: 3.9 and above*
+2. *pip version: 15.0.0 and above*
+3. *Required libraries: [rich](https://pypi.org/project/rich/) и зависимости (markdown-it-py, mdurl, pygments)*
+```pip install rich```
 
 ## Notes
 
