@@ -10,19 +10,19 @@ def calculate():
             num1 = float(num1)
             num2 = float(num2)
         
-            if action == '+': result = num1 + num2
-            elif action == '-': result = num1 - num2
-            elif action == '*': result = num1 * num2
-            elif action == '**': result = num1 ** num2
-            elif action == '%': result = num1 % num2
-            elif action == '/': 
-                if num2 != 0: result = num1 / num2
+            if action == '+': result = num1 + num2 # обслуживание сложения
+            elif action == '-': result = num1 - num2 # обслуживание вычитания
+            elif action == '*': result = num1 * num2 # обслуживание умножения
+            elif action == '**': result = num1 ** num2 # обслуживание возведения в степень
+            elif action == '%': result = num1 % num2 # обслуживание получения остатка от деления
+            elif action == '/': # обслуживание деления
+                if num2 != 0: result = num1 / num2 # проверка деления на ноль
                 else: raise ZeroDivisionError
             
             print("Результат:", result)
         except ValueError:
             print("Ошибка: одно из значений не является числом.")
         except ZeroDivisionError:
-            print("Ошибка: деление на ноль.")
+            print("Ошибка: делить на ноль нельзя.")
 while True:
     calculate()

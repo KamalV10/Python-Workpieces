@@ -22,7 +22,7 @@ def toggle_layout(text: str) -> str:
         result.append(new_char)
     return ''.join(result)
 text = input("Введите текст: ")
-reversed_text = text[::-1]
+reversed_text = text[::-1] # логика переворота текста
 result = toggle_layout(text) 
 print("Первозданный текст:", text) # вывод в консоль введенный текст
 print("Перевёрнутый текст:", reversed_text) # вывод в консоль перевернутый текст
