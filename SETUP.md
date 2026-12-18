@@ -1,5 +1,8 @@
 # SETUP.md
 
+> 🌐 **Язык / Language:** **Русский** | [English](./SETUP.en.md)  
+> 📑 **Разделы:** [Главная (README)](./README.md) • **Установка и требования (SETUP)**
+
 ## Требования
 
 ### [k_board.py](https://github.com/KamalV10/Python-Workpieces/blob/main/k_board.py)

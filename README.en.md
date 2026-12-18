@@ -1,5 +1,8 @@
 # README.en.md
 
+> 🌐 **Language / Язык:** [Русский](./README.md) | **English**  
+> 📑 **Sections:** **Overview (README)** • [Setup & Requirements (SETUP)](./SETUP.en.md)
+
 ## Description
 
 This repository contains usage examples for various Python libraries (including PyPI libraries). All files can be customized to your needs if necessary.
